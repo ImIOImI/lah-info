@@ -58,8 +58,6 @@ export const EVENT = {
     },
     /** Flip to true once the split above is confirmed correct. */
     marchConfirmed: false,
-    /** Why a starred rally is one to skip. */
-    starMeaning: TODO('what does a star on a rally mean, and why skip it?'),
   },
 
   /**
