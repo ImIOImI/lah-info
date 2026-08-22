@@ -3,10 +3,10 @@
  * Plain links inside a disclosure — works with JavaScript off and on any
  * phone browser, which matters more here than a native select would.
  */
-import { SUPPORTED, NAMES, type Lang } from '../i18n/ui';
+import { SUPPORTED, NAMES, localePath, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; path: string }
 const { lang, path } = Astro.props;
-const href = (l: Lang) => (l === 'en' ? `/${path}` : `/${l}/${path}`);
+const href = (l: Lang) => localePath(l, path);
 ---
 <details class="langs">
   <summary class="langs__now">{NAMES[lang]}</summary>

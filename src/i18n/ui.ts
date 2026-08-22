@@ -50,8 +50,21 @@ export function useTranslations(lang: Lang) {
   };
 }
 
-/** Prefixes a path with the locale, except for the default locale. */
+/**
+ * The site is served from a subdirectory on GitHub Pages, so every internal
+ * URL needs that prefix. BASE_URL is "/" in dev and "/lah-info/" in the build;
+ * strip the trailing slash so callers can append their own.
+ */
+const BASE = import.meta.env.BASE_URL.replace(/\/+$/, '');
+
+/** Prefixes a path with the base and the locale, except for the default locale. */
 export function localePath(lang: Lang, path: string): string {
   const clean = path.replace(/^\/+/, '');
-  return lang === 'en' ? `/${clean}` : `/${lang}/${clean}`;
+  const locale = lang === 'en' ? '' : `/${lang}`;
+  return `${BASE}${locale}/${clean}`;
+}
+
+/** Prefixes a file in public/ with the base, e.g. asset('favicon.svg'). */
+export function asset(path: string): string {
+  return `${BASE}/${path.replace(/^\/+/, '')}`;
 }

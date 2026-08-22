@@ -1,5 +1,5 @@
 ---
-import { NAMES, SCRIPT_FONT, isRtl, useTranslations, localePath, type Lang } from '../i18n/ui';
+import { NAMES, SCRIPT_FONT, asset, isRtl, useTranslations, localePath, type Lang } from '../i18n/ui';
 import { EVENT } from '../content/event';
 import LangSwitcher from '../components/LangSwitcher.astro';
 import Todo from '../components/Todo.astro';
@@ -26,7 +26,7 @@ const kingdom = EVENT.alliance.kingdom;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={asset('favicon.svg')} type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href={fontHref} />
