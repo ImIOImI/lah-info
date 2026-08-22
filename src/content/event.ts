@@ -19,7 +19,7 @@ export const EVENT = {
   alliance: {
     tag: 'LAH',
     /** What the three letters stand for. Shown under the logo in the footer. */
-    name: TODO('what does LAH stand for?'),
+    name: 'Last Hope',
     /** Kingshot state number, e.g. "1247". */
     state: TODO('which state number?'),
   },
