@@ -1,0 +1,72 @@
+---
+/**
+ * The page's centrepiece: the Bear Hunt's own damage meter, showing one
+ * alliance stalling partway up the reward tiers and Super Bear going past the
+ * top of them. Gold means reward tier and nothing else; ember is Super Bear.
+ */
+import { EVENT } from '../content/event';
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const { tiers, soloBest, superBest, numbersAreReal } = EVENT.ladder;
+const topTier = tiers[tiers.length - 1].damage;
+const scale = Math.max(superBest, topTier) * 1.06;
+const pct = (n: number) => `${((n / scale) * 100).toFixed(1)}%`;
+
+const compact = new Intl.NumberFormat(lang, { notation: 'compact', maximumFractionDigits: 1 });
+---
+<figure class="ladder" data-ladder>
+  <figcaption class="ladder__head">
+    <h2 class="ladder__title">{t('ladder.title')}</h2>
+    {!numbersAreReal && <p class="sample">{t('ladder.sample')}</p>}
+  </figcaption>
+
+  <div class="ladder__plot">
+    <div class="ladder__grid" aria-hidden="true">
+      {tiers.map((tier) => (
+        <span class="tick" style={`--x:${pct(tier.damage)}`}><b>{tier.label}</b></span>
+      ))}
+    </div>
+
+    <div class="ladder__row">
+      <div class="ladder__label">
+        <span class="ladder__who">{t('ladder.solo')}</span>
+        <span class="ladder__num">{compact.format(soloBest)}</span>
+      </div>
+      <div class="ladder__track">
+        <div class="ladder__fill" style={`--w:${pct(soloBest)}`}></div>
+      </div>
+    </div>
+
+    <div class="ladder__row ladder__row--super">
+      <div class="ladder__label">
+        <span class="ladder__who">{t('ladder.super')}</span>
+        <span class="ladder__num">{compact.format(superBest)}</span>
+      </div>
+      <div class="ladder__track">
+        <div class="ladder__fill" style={`--w:${pct(superBest)}`}></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="ladder__note">{t('ladder.caption')}</p>
+</figure>
+
+<script>
+  // One orchestrated moment: the bars climb once, when they scroll into view.
+  const ladders = document.querySelectorAll<HTMLElement>('[data-ladder]');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!still && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+      }
+    }, { threshold: 0.25 });
+    ladders.forEach((l) => io.observe(l));
+  } else {
+    ladders.forEach((l) => l.classList.add('is-visible'));
+  }
+</script>

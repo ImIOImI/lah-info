@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import SuperBear from '../components/page/SuperBear.astro';
+import { useTranslations } from '../i18n/ui';
+const lang = 'en' as const;
+const t = useTranslations(lang);
+---
+<Base lang={lang} path="super-bear" title={`${t('sb.title')} — ${t('site.title')}`}>
+  <SuperBear lang={lang} />
+</Base>

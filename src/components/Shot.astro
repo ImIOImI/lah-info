@@ -1,0 +1,18 @@
+---
+/**
+ * A screenshot slot. Drop the real file at public/shots/<name>.png and it
+ * renders in place of the labelled placeholder — no code change needed.
+ */
+import fs from 'node:fs';
+interface Props { name: string; caption: string }
+const { name, caption } = Astro.props;
+const exts = ['png', 'jpg', 'jpeg', 'webp'];
+const found = exts.map((e) => `/shots/${name}.${e}`)
+  .find((p) => fs.existsSync(new URL(`../../public${p}`, import.meta.url)));
+---
+<figure class="shot">
+  {found
+    ? <img src={found} alt={caption} loading="lazy" />
+    : <div class="shot__frame"><span class="shot__hint">{caption}</span></div>}
+  {found && <figcaption class="shot__cap">{caption}</figcaption>}
+</figure>

@@ -1,0 +1,84 @@
+/**
+ * ─────────────────────────────────────────────────────────────────────────
+ *  THE ONE FILE YOU FILL IN.
+ *
+ *  Everything here is language-neutral: numbers, times, names, IDs. The
+ *  translated sentences in src/i18n/locales/*.json wrap around these values,
+ *  so changing a number here updates all nine languages at once.
+ *
+ *  Anything still wrapped in TODO() renders on the page as a loud orange
+ *  badge, so nothing ships as a confident-looking invention.
+ * ─────────────────────────────────────────────────────────────────────────
+ */
+
+export const TODO = (question: string) => `TODO: ${question}`;
+export const isTodo = (v: unknown): v is string =>
+  typeof v === 'string' && v.startsWith('TODO:');
+
+export const EVENT = {
+  alliance: {
+    tag: 'LAH',
+    /** What the three letters stand for. Shown under the logo in the footer. */
+    name: TODO('what does LAH stand for?'),
+    /** Kingshot state number, e.g. "1247". */
+    state: TODO('which state number?'),
+  },
+
+  /** Who to contact in game, and what to send them. */
+  contact: {
+    inGameName: TODO('which LAH officer should players message in game?'),
+  },
+
+  schedule: {
+    /** e.g. "every Bear Hunt" or "the first Bear Hunt of each month". */
+    cadence: TODO('how often does Super Bear run?'),
+    /** 24h UTC, e.g. "19:00". Rendered next to a local-time converter. */
+    launchUtc: TODO('what time do the rallies launch, in UTC?'),
+  },
+
+  entry: {
+    /** Confirmed: the qualifying bar is a top joiner score of 100 million. */
+    minJoinerScore: 100_000_000,
+  },
+
+  /**
+   * The tier ladder in the hero — the page's centrepiece.
+   *
+   * `tiers` are the Bear Hunt reward thresholds as they appear in game.
+   * `soloBest`  = what a single strong alliance manages on a normal bear.
+   * `superBest` = what the combined Super Bear rallies have actually hit.
+   *
+   * Flip `numbersAreReal` to true once these are your real figures; until
+   * then the ladder is labelled as a sample so nobody quotes it as a record.
+   */
+  ladder: {
+    numbersAreReal: false,
+    tiers: [
+      { label: 'Tier 1', damage: 500_000_000 },
+      { label: 'Tier 2', damage: 1_000_000_000 },
+      { label: 'Tier 3', damage: 2_000_000_000 },
+      { label: 'Tier 4', damage: 3_500_000_000 },
+      { label: 'Max', damage: 5_000_000_000 },
+    ],
+    soloBest: 1_400_000_000,
+    superBest: 6_200_000_000,
+  },
+
+  /**
+   * Event-day timeline. `at` is minutes relative to launch (negative = before)
+   * and becomes the "−30 MIN" marker on the page. `shot` names the screenshot
+   * that belongs to the step — drop the file at public/shots/<shot>.png.
+   *
+   * Reorder, add, or delete steps freely; the page renders whatever is here.
+   */
+  steps: [
+    { key: 'gather', at: -30, shot: 'gather' },
+    { key: 'heal', at: -20, shot: 'heal' },
+    { key: 'stamina', at: -10, shot: 'stamina' },
+    { key: 'watch', at: -5, shot: 'watch' },
+    { key: 'join', at: 0, shot: 'join' },
+    { key: 'again', at: 5, shot: null },
+  ],
+} as const;
+
+export type Step = (typeof EVENT.steps)[number];
