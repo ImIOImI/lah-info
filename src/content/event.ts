@@ -30,10 +30,24 @@ export const EVENT = {
   },
 
   schedule: {
-    /** e.g. "every Bear Hunt" or "the first Bear Hunt of each month". */
-    cadence: TODO('how often does Super Bear run?'),
-    /** 24h UTC, e.g. "19:00". Rendered next to a local-time converter. */
-    launchUtc: TODO('what time do the rallies launch, in UTC?'),
+    /**
+     * A known occurrence, in UTC. Every other one is this plus a multiple of
+     * `everyDays`, and the countdown works forward from it forever.
+     *
+     * The real rule is "the Saturday after KvK", which a fixed 28-day cycle
+     * only tracks while KvK itself stays on four weeks. If KvK ever slips,
+     * move this anchor to the next correct Saturday and the countdown
+     * re-aligns from there.
+     */
+    anchor: '2026-08-22T19:00:00Z',
+    everyDays: 28,
+    /** 24h UTC. Shown as a plain time next to the countdown. */
+    launchUtc: '19:00',
+    /**
+     * How long rallies keep going after launch. Only decides how long the
+     * countdown reads "launching now" before it rolls to the next date.
+     */
+    windowMinutes: 60,
   },
 
   entry: {

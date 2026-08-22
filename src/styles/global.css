@@ -312,6 +312,55 @@ img { max-width: 100%; display: block; }
   margin: 0 0 0.5rem;
 }
 
+/* ── Countdown ─────────────────────────────────────────────────────────── */
+.cd { margin: 2rem 0 2.5rem; }
+.cd__state {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--ember);
+  margin: 0 0 0.75rem;
+}
+.cd__clock { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+.cd__clock[hidden] { display: none; }
+.cd__unit { display: flex; flex-direction: column; }
+.cd__n {
+  font-family: var(--display);
+  font-variation-settings: 'wdth' 82;
+  font-weight: 900;
+  font-size: clamp(2.75rem, 12vw, 5rem);
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.cd__u {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+  margin-top: 0.5rem;
+}
+.cd__local {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  margin: 1.25rem 0 0;
+}
+
+/* Event day: the countdown is replaced by the one thing worth saying. */
+.cd.is-live .cd__state {
+  font-size: clamp(1.75rem, 7vw, 3.25rem);
+  letter-spacing: -0.02em;
+  font-weight: 900;
+  line-height: 0.95;
+  margin-bottom: 0.5rem;
+}
+
+.when__rule { margin-top: 0; }
+
 /* ── Timeline ──────────────────────────────────────────────────────────── */
 .steps { list-style: none; margin: 2.5rem 0 0; padding: 0; }
 .step {
