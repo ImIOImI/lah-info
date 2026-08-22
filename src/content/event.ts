@@ -90,7 +90,7 @@ export const EVENT = {
    */
   heroes: {
     leaders: ['Amadeus', 'Petra', 'Rosa', 'Vivian', 'Triton', 'Yang'],
-    joiners: ['Chenko', 'Yenwoo', 'Amane', 'Margot', 'Vivian'],
+    joiners: ['Chenko', 'Yeonwoo', 'Amane', 'Margot', 'Vivian'],
   },
 
   /**
