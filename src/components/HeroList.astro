@@ -1,0 +1,50 @@
+---
+/**
+ * A row of recommended heroes for one seat.
+ *
+ * Portraits are optional. A hero with no picture gets a lettered tile rather
+ * than an empty box, so the list reads as finished either way and a portrait
+ * can be dropped in later without touching the markup.
+ */
+import { Image } from 'astro:assets';
+import { EVENT } from '../content/event';
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; seat: 'leaders' | 'joiners' }
+const { lang, seat } = Astro.props;
+const t = useTranslations(lang);
+
+const portraits = import.meta.glob<{ default: ImageMetadata }>(
+  '/src/heroes/*.{png,jpg,jpeg,webp}',
+  { eager: true },
+);
+
+const { leaders, joiners } = EVENT.heroes;
+const other = seat === 'leaders' ? joiners : leaders;
+
+const list = EVENT.heroes[seat].map((name) => {
+  const hit = Object.entries(portraits).find(([path]) =>
+    new RegExp(`/${name.toLowerCase()}\\.[a-z]+$`, 'i').test(path),
+  );
+  return {
+    name,
+    portrait: hit?.[1].default,
+    // Named in both lists, so they are worth bringing whichever seat you take.
+    both: (other as readonly string[]).includes(name),
+  };
+});
+---
+<div class="seat">
+  <h3 class="seat__title">{t(`heroes.${seat}`)}</h3>
+  <ul class="picks">
+    {list.map((hero) => (
+      <li class="pick">
+        {hero.portrait
+          ? <Image class="pick__face" src={hero.portrait} alt={hero.name} widths={[96, 192]} sizes="96px" loading="lazy" />
+          : <span class="pick__face pick__face--blank" aria-hidden="true">{hero.name.slice(0, 1)}</span>}
+        <span class="pick__name">{hero.name}</span>
+        {hero.both && <span class="pick__both">{t('heroes.both')}</span>}
+      </li>
+    ))}
+  </ul>
+</div>

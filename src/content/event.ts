@@ -79,6 +79,21 @@ export const EVENT = {
   },
 
   /**
+   * Recommended heroes, by seat. These are recommendations like the march
+   * split, not rules — nobody is removed for bringing something else.
+   *
+   * A hero named in both lists is marked as working in either seat, so keep
+   * the duplicate rather than picking one list for them.
+   *
+   * Portraits are optional: drop src/heroes/<name lowercased>.png and it
+   * replaces the lettered tile. Order is the order they appear.
+   */
+  heroes: {
+    leaders: ['Amadeus', 'Petra', 'Rosa', 'Vivian', 'Triton', 'Yang'],
+    joiners: ['Chenko', 'Yenwoo', 'Amane', 'Margot', 'Vivian'],
+  },
+
+  /**
    * Rallies launch in waves. The hunting trap sits on the map as a diamond
    * with a point at the north; its four sides are the edges between those
    * points. Player cities crowd each side, and the side you are on carries

@@ -7,6 +7,7 @@ import WaveOrder from '../WaveOrder.astro';
 import TrapSides from '../TrapSides.astro';
 import Shot from '../Shot.astro';
 import ScoreBoard from '../ScoreBoard.astro';
+import HeroList from '../HeroList.astro';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -122,6 +123,18 @@ const hosts = new Intl.ListFormat(lang, { type: 'disjunction' })
     <h2 class="penalty__title">{t('penalty.title')}</h2>
     <p class="lede">{t('penalty.body')}</p>
     <p class="penalty__note">{t('penalty.note')}</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="h-section">{t('heroes.title')}</h2>
+    <p class="lede">{t('heroes.body')}</p>
+    <div class="seats">
+      <HeroList lang={lang} seat="leaders" />
+      <HeroList lang={lang} seat="joiners" />
+    </div>
+    <p class="picks__note">{t('heroes.note')}</p>
   </div>
 </section>
 

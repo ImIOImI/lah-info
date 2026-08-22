@@ -217,6 +217,58 @@ img { max-width: 100%; display: block; }
   margin-bottom: 1.25rem;
 }
 
+/* ── Heroes ────────────────────────────────────────────────────────────── */
+.seats { display: grid; gap: 3rem; margin-top: 2.5rem; }
+@media (min-width: 46rem) { .seats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3.5rem; } }
+
+.seat__title {
+  font-size: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--ember);
+  margin-bottom: 1.5rem;
+}
+
+.picks { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem 1rem; grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr)); }
+.pick { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.5rem; }
+
+.pick__face {
+  width: 100%;
+  aspect-ratio: 1;
+  max-width: 5.5rem;
+  object-fit: cover;
+  border: 1px solid var(--hair);
+  background: var(--drift);
+}
+/* No portrait yet: a lettered tile, so the list still reads as finished. */
+.pick__face--blank {
+  display: grid;
+  place-items: center;
+  font-family: var(--display);
+  font-variation-settings: 'wdth' 80;
+  font-weight: 900;
+  font-size: 2.25rem;
+  color: var(--pelt);
+}
+.pick__name {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+.pick__both {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.5625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--snow);
+  background: var(--pelt);
+  padding: 0.1rem 0.35rem;
+}
+.picks__note { margin-top: 2.5rem; color: var(--ink-soft); max-width: 52ch; font-size: 0.9375rem; }
+
 /* ── Countdown ─────────────────────────────────────────────────────────── */
 .cd { margin: 2rem 0 2.5rem; }
 .cd__state {
