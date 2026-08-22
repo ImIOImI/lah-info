@@ -25,10 +25,10 @@
   "step.gather.body": "Player cities crowd the four sides of the alliance hunting trap. Move to a side well ahead of time and read the start time posted on it. Do not start a rally of your own.",
   "step.gather.shot": "The Super Bear bookmark on the map, beside the alliance hunting trap, with a player arriving",
   "step.watch.title": "Watch alliance chat",
-  "step.watch.body": "Rally leaders are named in chat. Learn the names now so you are not reading when the rally opens.",
+  "step.watch.body": "Rally leaders are named in chat. Learn the names now, and check the start time on your side of the trap, so you are not reading either when your wave comes.",
   "step.watch.shot": "Alliance chat with the rally leader list posted",
-  "step.join.title": "Join the moment it opens",
-  "step.join.body": "Tap join the moment a rally appears. Both rules apply here: the exact march, and the rally with the least time left.",
+  "step.join.title": "Launch on your wave",
+  "step.join.body": "Go when the clock reaches the time posted on your side of the trap — not when everyone else goes. Take the rally that ends soonest, and keep to the 110,000 cap.",
   "step.join.shot": "Rally join screen with the join button highlighted",
   "step.again.title": "Again, until it drops",
   "step.again.body": "Join the next rally as soon as you can. Keep going until the bear is down or the event window closes.",
@@ -96,5 +96,6 @@
   "dir.nw": "NW",
   "dir.e": "E",
   "dir.s": "S",
-  "dir.w": "W"
+  "dir.w": "W",
+  "step.join.link": "See the four wave times"
 }

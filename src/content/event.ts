@@ -105,13 +105,15 @@ export const EVENT = {
    * and becomes the time marker on the page. Use a pair for a window, e.g.
    * [-120, -60] renders as "1-2 hours before". `shot` names the screenshot
    * that belongs to the step — drop the file at src/shots/<shot>.png.
+   * `link` points a step back at a section, with the label in
+   * step.<key>.link.
    *
    * Reorder, add, or delete steps freely; the page renders whatever is here.
    */
   steps: [
     { key: 'gather', at: [-120, -60], shot: 'gather' },
     { key: 'watch', at: -5, shot: 'watch' },
-    { key: 'join', at: 0, shot: 'join' },
+    { key: 'join', at: 0, shot: 'join', link: 'waves' },
     { key: 'again', at: 5, shot: null },
   ],
 } as const;

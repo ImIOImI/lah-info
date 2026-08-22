@@ -287,6 +287,20 @@ img { max-width: 100%; display: block; }
 .step--launch .step__when { color: var(--ember); }
 .step__title { font-size: 1.5rem; margin-bottom: 0.5rem; }
 .step__body { color: var(--ink-soft); max-width: 48ch; }
+.step__link {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ember);
+  text-decoration: none;
+  border-bottom: 2px solid var(--ember);
+  padding-bottom: 2px;
+}
+.step__link:hover { color: var(--iron); border-color: var(--iron); }
 
 @media (min-width: 48rem) {
   .step { grid-template-columns: 8rem minmax(0, 1fr) minmax(0, 18rem); gap: 2rem; align-items: start; }
