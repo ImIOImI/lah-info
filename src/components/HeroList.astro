@@ -19,20 +19,11 @@ const portraits = import.meta.glob<{ default: ImageMetadata }>(
   { eager: true },
 );
 
-const { leaders, joiners } = EVENT.heroes;
-const other = seat === 'leaders' ? joiners : leaders;
-
 const list = EVENT.heroes[seat].map((name) => {
   const hit = Object.entries(portraits).find(([path]) =>
     new RegExp(`/${name.toLowerCase()}\\.[a-z]+$`, 'i').test(path),
   );
-  return {
-    name,
-    portrait: hit?.[1].default,
-    // Flagged on the leaders side only: saying it twice adds nothing, and the
-    // duplicate portrait already shows they work in either seat.
-    both: seat === 'leaders' && (other as readonly string[]).includes(name),
-  };
+  return { name, portrait: hit?.[1].default };
 });
 ---
 <div class="seat">
@@ -44,7 +35,6 @@ const list = EVENT.heroes[seat].map((name) => {
           ? <Image class="pick__face" src={hero.portrait} alt={hero.name} widths={[96, 192]} sizes="96px" loading="lazy" />
           : <span class="pick__face pick__face--blank" aria-hidden="true">{hero.name.slice(0, 1)}</span>}
         <span class="pick__name">{hero.name}</span>
-        {hero.both && <span class="pick__both">{t('heroes.both')}</span>}
       </li>
     ))}
   </ul>

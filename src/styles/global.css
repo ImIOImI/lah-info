@@ -257,16 +257,6 @@ img { max-width: 100%; height: auto; display: block; }
   letter-spacing: 0.06em;
   line-height: 1.2;
 }
-.pick__both {
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: 0.5625rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--snow);
-  background: var(--pelt);
-  padding: 0.1rem 0.35rem;
-}
 .picks__note { margin-top: 2.5rem; color: var(--ink-soft); max-width: 52ch; font-size: 0.9375rem; }
 
 /* ── Countdown ─────────────────────────────────────────────────────────── */

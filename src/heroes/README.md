@@ -8,6 +8,5 @@ so a screenshot straight from the hero screen is fine.
 The names come from `heroes` in `src/content/event.ts`. Adding a hero there
 adds a tile; giving it a portrait here fills the tile in.
 
-These are recommendations, not rules, and a hero listed under both seats is
-marked "Either seat" automatically — keep the duplicate rather than choosing
-one list.
+These are recommendations, not rules. A hero listed under both seats simply
+appears twice and shares the one portrait file.

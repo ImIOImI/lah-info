@@ -82,8 +82,7 @@ export const EVENT = {
    * Recommended heroes, by seat. These are recommendations like the march
    * split, not rules — nobody is removed for bringing something else.
    *
-   * A hero named in both lists is marked as working in either seat, so keep
-   * the duplicate rather than picking one list for them.
+   * A hero can appear in both lists; they simply show up twice.
    *
    * Portraits are optional: drop src/heroes/<name lowercased>.png and it
    * replaces the lettered tile. Order is the order they appear.
