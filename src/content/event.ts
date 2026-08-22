@@ -115,9 +115,7 @@ export const EVENT = {
    */
   steps: [
     { key: 'gather', at: [-120, -60], shot: 'gather' },
-    { key: 'watch', at: -5, shot: 'watch' },
-    { key: 'join', at: 0, shot: 'join', link: 'waves' },
-    { key: 'again', at: 5, shot: null },
+    { key: 'join', at: 0, shot: null, link: 'waves' },
   ],
 } as const;
 
