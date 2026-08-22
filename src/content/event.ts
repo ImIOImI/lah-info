@@ -24,9 +24,9 @@ export const EVENT = {
     state: TODO('which state number?'),
   },
 
-  /** Who to contact in game, and what to send them. */
+  /** Who to ask about taking part. R4 is the officer rank in each alliance. */
   contact: {
-    inGameName: TODO('which LAH officer should players message in game?'),
+    r4Of: ['DEE', 'ICE', 'LAH'],
   },
 
   schedule: {

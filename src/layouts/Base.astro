@@ -2,6 +2,7 @@
 import { NAMES, SCRIPT_FONT, isRtl, useTranslations, localePath, type Lang } from '../i18n/ui';
 import { EVENT, isTodo } from '../content/event';
 import LangSwitcher from '../components/LangSwitcher.astro';
+import Todo from '../components/Todo.astro';
 import '../styles/global.css';
 
 interface Props { lang: Lang; title: string; path: string }
@@ -53,6 +54,7 @@ const haveState = !isTodo(state);
     <footer class="band band--iron foot">
       <div class="wrap">
         <p class="foot__mark">LAH</p>
+        <p class="foot__name"><Todo value={EVENT.alliance.name} label={t('todo.label')} /></p>
         <p>{haveState && `${t('footer.state', { state })} · `}{NAMES[lang]}</p>
         <p>{t('footer.built')}</p>
       </div>

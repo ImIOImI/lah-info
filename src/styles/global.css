@@ -658,6 +658,7 @@ img { max-width: 100%; display: block; }
 /* ── Footer ────────────────────────────────────────────────────────────── */
 .foot { padding-block: 3rem; font-size: 0.875rem; }
 .foot__mark { font-family: var(--display); font-weight: 900; font-size: 2rem; }
+.foot__name { margin-bottom: 0.75rem; }
 .foot p { color: rgb(237 241 245 / 0.6); }
 
 /* ── Detail rows ───────────────────────────────────────────────────────── */
