@@ -80,14 +80,19 @@
   "day.beforeHours": "{n} hours before",
   "day.beforeRange": "{a}-{b} hours before",
   "waves.title": "Rallies go in waves",
-  "waves.body": "Nobody launches all at once. Player cities crowd the four sides of the alliance hunting trap, and every side carries its own start time. Whichever side you are on is the time you go.",
+  "waves.body": "Nobody launches all at once. The hunting trap sits on the map as a diamond, with a point at the north. Player cities crowd all four of its sides, and each side carries its own start time.",
   "waves.order": "Wave order",
   "waves.clock": "The clock counts down from {from} to zero.",
   "waves.warn": "A lower number is a later wave, not an earlier one.",
   "waves.find": "Read the time posted on your side of the trap, and launch when the clock reaches it.",
   "waves.shot": "The same four sides on the map, each with its start time posted above it",
-  "trap.alt": "The hunting trap in the middle with player cities on all four sides, each side labelled with its own start time",
+  "trap.alt": "The hunting trap drawn as a diamond with a point at the north. Player cities crowd its four sides, north-east, south-east, south-west and north-west, and each side is labelled with its own start time.",
   "trap.trap1": "Bear",
   "trap.trap2": "trap",
-  "trap.caption": "Four sides, four start times. Your city's side decides yours."
+  "trap.caption": "Your city's side of the diamond is your start time.",
+  "dir.n": "N",
+  "dir.ne": "NE",
+  "dir.se": "SE",
+  "dir.sw": "SW",
+  "dir.nw": "NW"
 }
