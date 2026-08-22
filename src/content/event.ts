@@ -76,17 +76,25 @@ export const EVENT = {
   },
 
   /**
-   * Rallies launch in waves rather than all at once. Which side of the
-   * hunting trap you stand on decides your wave, and the bookmark you are
-   * sent to is labelled with your start time.
+   * Rallies launch in waves. Player cities crowd the four sides of the
+   * alliance hunting trap, and each side carries a label telling everyone on
+   * it when to start. Your side is your start time.
    *
-   * The clock counts DOWN from 30:00 to zero, so a LOWER number is a LATER
-   * wave. Times are read off the bookmarks placed around the trap — add,
-   * remove or reorder them here and the page follows.
+   * `sides` is in diagram order, clockwise from the top. If the diagram does
+   * not match how the sides actually sit on the map, reorder these four and
+   * both the diagram and the wave list follow.
+   *
+   * The clock counts DOWN from 30:00, so the wave order is the times sorted
+   * highest first — that is derived, not written down twice.
    */
   waves: {
     clockFrom: '30:00',
-    times: ['30:00', '29:00', '28:30', '28:00'],
+    sides: [
+      { time: '29:00' },
+      { time: '28:30' },
+      { time: '28:00' },
+      { time: '30:00' },
+    ],
   },
 
   /**

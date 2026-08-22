@@ -14,7 +14,13 @@ import { useTranslations, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-const { times } = EVENT.waves;
+// The clock runs down, so the wave order is simply the side times sorted
+// highest first. Deriving it keeps it from ever disagreeing with the diagram.
+const secs = (t: string) => {
+  const [m, s] = t.split(':').map(Number);
+  return m * 60 + s;
+};
+const times = [...EVENT.waves.sides].map((s) => s.time).sort((a, b) => secs(b) - secs(a));
 const num = new Intl.NumberFormat(lang);
 ---
 <div class="waves">
