@@ -22,7 +22,7 @@
   "day.before": "{n} min before",
   "day.after": "{n} min after",
   "step.gather.title": "Go to the Super Bear bookmark",
-  "step.gather.body": "LAH places a bookmark on the map called Super Bear. Open it and move there — it drops you next to the alliance hunting trap. Do not start a rally of your own.",
+  "step.gather.body": "LAH places a bookmark on the map called Super Bear. Open it and move there well ahead of time — it drops you next to the alliance hunting trap. Do not start a rally of your own.",
   "step.gather.shot": "The Super Bear bookmark on the map, beside the alliance hunting trap, with a player arriving",
   "step.heal.title": "Heal everything",
   "step.heal.body": "Wounded troops do no damage. Empty your infirmary before the first rally, not between rallies.",
@@ -82,5 +82,7 @@
   "faq.title": "Questions",
   "faq.archers.q": "What if I don't have enough archers?",
   "faq.archers.a": "Bring every archer you have, then fill the rest of the 110,000 with extra cavalry. Getting close to the recommended split is what earns everyone the most points, but a full march with extra cavalry is far better than a short one.",
-  "penalty.note": "The recommended split is not one of the rules. Nobody is removed for being short on archers."
+  "penalty.note": "The recommended split is not one of the rules. Nobody is removed for being short on archers.",
+  "day.beforeHours": "{n} hours before",
+  "day.beforeRange": "{a}-{b} hours before"
 }

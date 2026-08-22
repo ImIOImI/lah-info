@@ -77,13 +77,14 @@ export const EVENT = {
 
   /**
    * Event-day timeline. `at` is minutes relative to launch (negative = before)
-   * and becomes the "−30 MIN" marker on the page. `shot` names the screenshot
-   * that belongs to the step — drop the file at public/shots/<shot>.png.
+   * and becomes the time marker on the page. Use a pair for a window, e.g.
+   * [-120, -60] renders as "1-2 hours before". `shot` names the screenshot
+   * that belongs to the step — drop the file at src/shots/<shot>.png.
    *
    * Reorder, add, or delete steps freely; the page renders whatever is here.
    */
   steps: [
-    { key: 'gather', at: -30, shot: 'gather' },
+    { key: 'gather', at: [-120, -60], shot: 'gather' },
     { key: 'heal', at: -20, shot: 'heal' },
     { key: 'stamina', at: -10, shot: 'stamina' },
     { key: 'watch', at: -5, shot: 'watch' },
