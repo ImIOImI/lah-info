@@ -85,8 +85,6 @@ export const EVENT = {
    */
   steps: [
     { key: 'gather', at: [-120, -60], shot: 'gather' },
-    { key: 'heal', at: -20, shot: 'heal' },
-    { key: 'stamina', at: -10, shot: 'stamina' },
     { key: 'watch', at: -5, shot: 'watch' },
     { key: 'join', at: 0, shot: 'join' },
     { key: 'again', at: 5, shot: null },

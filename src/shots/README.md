@@ -7,8 +7,6 @@ matching placeholder box on the page is replaced automatically.
 |---|---|
 | `score` | Bear Hunt results, with your top joiner score visible |
 | `gather` | The Super Bear map bookmark beside the alliance hunting trap |
-| `heal` | Infirmary with all troops healed |
-| `stamina` | Stamina counter and refill options |
 | `watch` | Alliance chat with the rally leader list posted |
 | `join` | Rally join screen, join button visible |
 | `march` | March setup screen with the three troop counts visible |
