@@ -60,8 +60,10 @@ export const EVENT = {
    */
   rules: {
     /**
-     * "110k troops, 1-11-98", confirmed: 1k infantry, 11k cavalry,
-     * 98k archers, totalling 110k.
+     * The 110,000 total is the hard rule — the cap on what anyone marches.
+     * The three-way split under it is a recommendation, not enforced: it is
+     * the shape that scores best, and players short on archers make the
+     * difference up in cavalry.
      */
     march: {
       total: 110_000,
@@ -69,8 +71,8 @@ export const EVENT = {
       cavalry: 11_000,
       archers: 98_000,
     },
-    /** Confirmed correct. */
-    marchConfirmed: true,
+    /** Questions answered under Rule 1. Add a key plus faq.<key>.q / .a. */
+    faq: ['archers'],
   },
 
   /**

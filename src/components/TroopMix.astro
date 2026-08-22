@@ -1,8 +1,11 @@
 ---
 /**
- * The required march as one proportional bar plus a counted legend. The shape
- * of the bar carries the rule on its own — a reader who takes in nothing else
- * can see that this march is almost entirely archers.
+ * The recommended march shape as one proportional bar plus a counted legend.
+ * The bar carries the advice on its own — a reader who takes in nothing else
+ * can see the march is almost entirely archers.
+ *
+ * This is the recommendation, not the rule. The rule is the 110,000 cap,
+ * which is stated above this on the page.
  */
 import { EVENT } from '../content/event';
 import { useTranslations, type Lang } from '../i18n/ui';
@@ -20,8 +23,7 @@ const parts = [
 ] as const;
 ---
 <div class="mix">
-  <p class="mix__total">{num.format(total)}</p>
-  <p class="numlabel">{t('rule1.totallabel')}</p>
+  <p class="mix__label">{t('mix.title')}</p>
 
   <div class="mix__bar" role="img" aria-label={parts.map((p) => `${t(`troop.${p.key}`)} ${num.format(p.n)}`).join(', ')}>
     {parts.map((p) => (
@@ -37,4 +39,6 @@ const parts = [
       </li>
     ))}
   </ul>
+
+  <p class="mix__note">{t('mix.note')}</p>
 </div>

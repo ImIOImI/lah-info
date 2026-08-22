@@ -203,6 +203,14 @@ img { max-width: 100%; display: block; }
 
 /* ── Consequence ───────────────────────────────────────────────────────── */
 .penalty { padding-block: clamp(3rem, 9vw, 5rem); }
+.penalty__note {
+  font-size: 0.9375rem;
+  color: rgb(237 241 245 / 0.55);
+  border-inline-start: 2px solid rgb(237 241 245 / 0.25);
+  padding-inline-start: 1rem;
+  margin-top: 1.5rem;
+  max-width: 46ch;
+}
 .penalty__title {
   font-size: clamp(1.875rem, 6.5vw, 3.5rem);
   max-width: 18ch;
@@ -328,7 +336,22 @@ img { max-width: 100%; display: block; }
 }
 
 /* ── Troop mix ─────────────────────────────────────────────────────────── */
-.mix { margin-bottom: 1.5rem; }
+.mix { margin: 1.75rem 0 0; }
+.mix__label {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+  margin: 0 0 0.75rem;
+}
+.mix__note {
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+  margin: 0.9rem 0 0;
+  max-width: 48ch;
+}
 .mix__total {
   font-family: var(--display);
   font-variation-settings: 'wdth' 82;
@@ -372,6 +395,26 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.1em;
 }
 .mix__n { font-variant-numeric: tabular-nums; font-weight: 700; }
+
+/* ── Questions ─────────────────────────────────────────────────────────── */
+.faq { margin-top: 2rem; border-top: 1px solid var(--hair); padding-top: 1.5rem; }
+.faq__label {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+  margin: 0 0 1rem;
+}
+.faq__item + .faq__item { margin-top: 1.5rem; }
+.faq__q {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 1.125rem;
+  margin-bottom: 0.4rem;
+}
+.faq__a { color: var(--ink-soft); max-width: 52ch; margin: 0; }
 
 /* ── Screenshot slots ──────────────────────────────────────────────────── */
 .shot { margin: 0; }
