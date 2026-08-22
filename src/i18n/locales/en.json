@@ -52,7 +52,6 @@
   "rule2.title": "Take the rally that ends soonest",
   "rule2.body": "The rally list already sorts by which one ends first, so the rally at the top is usually the one to join. A slot still empty when a rally launches is damage nobody gets.",
   "rule2.star": "One thing breaks that order.",
-  "rule2.shot": "Three starred rallies pinned to the top — 3:59, 3:39, 3:43. Not in time order. The one to join is the second.",
   "troop.infantry": "Infantry",
   "troop.cavalry": "Cavalry",
   "troop.archers": "Archers",
@@ -97,5 +96,9 @@
   "dir.e": "E",
   "dir.s": "S",
   "dir.w": "W",
-  "step.join.link": "See the four wave times"
+  "step.join.link": "See the four wave times",
+  "rule2.sorted.label": "No stars set",
+  "rule2.sorted.cap": "The list runs soonest first — 2:17 above 2:25. Take the top one.",
+  "rule2.starred.label": "One player starred",
+  "rule2.starred.cap": "The same three rallies. Gonzo is starred, so his 2:17 sits above two rallies on 2:09. The top one is now the wrong one."
 }

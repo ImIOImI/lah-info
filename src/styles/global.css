@@ -329,6 +329,7 @@ img { max-width: 100%; display: block; }
 /* The one exception to Rule 2 — set apart so it is not skimmed past. */
 .caveat {
   margin-top: 1.5rem;
+  max-width: 58ch;
   border-inline-start: 4px solid var(--ember);
   padding: 0.25rem 0 0.25rem 1.25rem;
 }
@@ -346,7 +347,23 @@ img { max-width: 100%; display: block; }
 .caveat__do { font-weight: 700; margin: 0; }
 @media (min-width: 48rem) {
   .rule { grid-template-columns: 8rem minmax(0, 1fr) minmax(0, 18rem); gap: 2rem; align-items: start; }
+  /* A rule carrying a comparison gives the pair the full width instead. */
+  .rule--pair { grid-template-columns: 8rem minmax(0, 1fr); }
   .rule__tag { padding-top: 0.5rem; }
+}
+
+/* ── Before and after ──────────────────────────────────────────────────── */
+.pair { display: grid; gap: 1.75rem; margin-top: 2rem; }
+@media (min-width: 34rem) { .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pair .shot img { max-height: 30rem; }
+.shot__label {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ember);
+  margin: 0 0 0.6rem;
 }
 
 /* ── Troop mix ─────────────────────────────────────────────────────────── */

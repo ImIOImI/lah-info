@@ -9,8 +9,8 @@
  */
 import { Image } from 'astro:assets';
 
-interface Props { name: string; caption: string }
-const { name, caption } = Astro.props;
+interface Props { name: string; caption: string; label?: string }
+const { name, caption, label } = Astro.props;
 
 const files = import.meta.glob<{ default: ImageMetadata }>(
   '/src/shots/*.{png,jpg,jpeg,webp}',
@@ -21,6 +21,7 @@ const hit = Object.entries(files).find(([path]) =>
 );
 ---
 <figure class="shot">
+  {label && <p class="shot__label">{label}</p>}
   {hit
     ? <Image
         src={hit[1].default}
