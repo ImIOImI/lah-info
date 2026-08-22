@@ -1,0 +1,54 @@
+---
+/**
+ * A screenshot with boxes drawn over the parts that matter.
+ *
+ * The marks are positioned HTML, not burned into the image, so their labels
+ * come from the locale files and translate with the page. Every coordinate is
+ * a percentage of the image box, so they hold at any width and in RTL.
+ *
+ * Percentages are measured against one specific image. Replacing a screenshot
+ * means re-measuring its marks.
+ */
+import { Image } from 'astro:assets';
+import { useTranslations, type Lang } from '../i18n/ui';
+
+export interface Mark {
+  /** Label key, looked up as `<prefix>.<key>`. */
+  key: string;
+  tone: 'ember' | 'iron';
+  /** Percentages of the image box. */
+  top: number;
+  height: number;
+  left?: number;
+  right?: number;
+  /** Sit the label fully above the box, for boxes too short to straddle. */
+  tagAbove?: boolean;
+}
+
+interface Props { lang: Lang; name: string; prefix: string; marks: readonly Mark[] }
+const { lang, name, prefix, marks } = Astro.props;
+const t = useTranslations(lang);
+
+const files = import.meta.glob<{ default: ImageMetadata }>(
+  '/src/shots/*.{png,jpg,jpeg,webp}',
+  { eager: true },
+);
+const hit = Object.entries(files).find(([path]) =>
+  new RegExp(`/${name}\\.[a-z]+$`, 'i').test(path),
+);
+if (!hit) throw new Error(`MarkedShot: no image at src/shots/${name}.*`);
+---
+<figure class="anno">
+  <div class="anno__stage">
+    <Image src={hit[1].default} alt={t(`${prefix}.alt`)} widths={[420, 840]} sizes="(min-width: 52rem) 26rem, 90vw" loading="lazy" />
+    {marks.map((m) => (
+      <div
+        class={`anno__box anno__box--${m.tone}${m.tagAbove ? ' anno__box--above' : ''}`}
+        style={`--top:${m.top}%;--height:${m.height}%;--left:${m.left ?? 5.7}%;--right:${m.right ?? 5.8}%`}
+      >
+        <span class="anno__tag">{t(`${prefix}.${m.key}`)}</span>
+      </div>
+    ))}
+  </div>
+  <figcaption class="shot__cap">{t(`${prefix}.caption`)}</figcaption>
+</figure>

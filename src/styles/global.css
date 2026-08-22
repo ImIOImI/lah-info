@@ -411,14 +411,14 @@ img { max-width: 100%; height: auto; display: block; }
 
 .anno__box {
   position: absolute;
-  inset-inline: 5.7% 5.8%;
+  inset-inline: var(--left) var(--right);
   top: var(--top);
   height: var(--height);
   border: 3px solid;
   pointer-events: none;
 }
-.anno__box--joiner { border-color: var(--ember); }
-.anno__box--leader { border-color: var(--iron); }
+.anno__box--ember { border-color: var(--ember); }
+.anno__box--iron  { border-color: var(--iron); }
 
 /* The tag straddles the box's top edge, so it covers almost nothing. */
 .anno__tag {
@@ -436,8 +436,10 @@ img { max-width: 100%; height: auto; display: block; }
   padding: 0.1rem 0.45rem;
   color: var(--snow);
 }
-.anno__box--joiner .anno__tag { background: var(--ember); }
-.anno__box--leader .anno__tag { background: var(--iron); }
+/* A box only a row tall has no room to straddle; lift the tag clear of it. */
+.anno__box--above .anno__tag { transform: translateY(-100%); }
+.anno__box--ember .anno__tag { background: var(--ember); }
+.anno__box--iron .anno__tag { background: var(--iron); }
 
 /* ── Before and after ──────────────────────────────────────────────────── */
 .pair { display: grid; gap: 1.75rem; margin-top: 2rem; }

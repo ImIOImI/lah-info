@@ -6,7 +6,7 @@ import Countdown from '../Countdown.astro';
 import WaveOrder from '../WaveOrder.astro';
 import TrapSides from '../TrapSides.astro';
 import Shot from '../Shot.astro';
-import ScoreBoard from '../ScoreBoard.astro';
+import MarkedShot from '../MarkedShot.astro';
 import HeroList from '../HeroList.astro';
 
 interface Props { lang: Lang }
@@ -65,7 +65,15 @@ const hosts = new Intl.ListFormat(lang, { type: 'disjunction' })
           <p class="caveat__do">{t('leading.do')}</p>
         </div>
       </div>
-      <ScoreBoard lang={lang} />
+      <MarkedShot
+        lang={lang}
+        name="score"
+        prefix="anno"
+        marks={[
+          { key: 'joiner', tone: 'ember', top: 9.5, height: 10.9 },
+          { key: 'leader', tone: 'iron', top: 57.7, height: 11.9 },
+        ]}
+      />
     </div>
   </div>
 </section>
@@ -94,7 +102,15 @@ const hosts = new Intl.ListFormat(lang, { type: 'disjunction' })
           ))}
         </div>
       </div>
-      <Shot name="march" caption={t('rule1.shot')} />
+      <MarkedShot
+        lang={lang}
+        name="march"
+        prefix="march"
+        marks={[
+          { key: 'cap', tone: 'ember', top: 16.4, height: 5.6, left: 2.5, right: 56, tagAbove: true },
+          { key: 'split', tone: 'iron', top: 56.8, height: 42.4, left: 0.5, right: 0.5 },
+        ]}
+      />
     </div>
 
     <div class="rule rule--pair">

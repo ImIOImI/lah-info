@@ -5,7 +5,7 @@ matching placeholder box on the page is replaced automatically.
 
 | Slot | What to capture |
 |---|---|
-| `score` | A rally's Damage Point Details, showing joiner scores. **Marked up by `src/components/ScoreBoard.astro`, whose box positions are percentages measured against the current 836x1265 image — re-measure them, and update `anno.caption`, if you replace it.** |
+| `score` | A rally's Damage Point Details, showing joiner scores. **Marked up by `MarkedShot` from `SuperBear.astro`, with box positions measured against the current 836x1265 crop — re-measure them, and update `anno.caption`, if you replace it.** |
 | `gather` | Player cities crowded around the alliance hunting trap |
 | `rally-sorted` | Rally list with no stars set, running soonest first |
 | `rally-starred` | The same rallies with one player starred, pinned out of order. **Both captions in `en.json` quote the countdowns in the current images — update `rule2.sorted.cap` and `rule2.starred.cap` if you replace them.** |

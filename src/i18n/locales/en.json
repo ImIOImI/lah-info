@@ -106,5 +106,9 @@
   "heroes.leaders": "Leading a rally",
   "heroes.joiners": "Joining a rally",
   "heroes.both": "Either seat",
-  "heroes.note": "Bring the best you actually have levelled. A well-built hero from outside this list beats a neglected one on it."
+  "heroes.note": "Bring the best you actually have levelled. A well-built hero from outside this list beats a neglected one on it.",
+  "march.cap": "The cap",
+  "march.split": "Recommended split",
+  "march.alt": "The Deploy screen with 110,000 of 170,210 troops marched: 1,000 Apex Infantry, 11,000 Apex Cavalry and 98,000 Apex Archers.",
+  "march.caption": "The Deploy screen set up correctly. 1,000 infantry, 11,000 cavalry, 98,000 archers — 110,000 in total."
 }
