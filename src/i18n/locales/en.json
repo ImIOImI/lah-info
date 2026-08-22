@@ -61,7 +61,6 @@
   "rule1.totallabel": "Troops per march",
   "rule1.body": "Not close to it. Exactly it. The mix decides your damage against the bear far more than the total does, so a fuller march with the wrong split is worse than this one.",
   "rule1.shot": "March setup screen with the three troop counts visible",
-  "rule1.unconfirmed": "Split still being confirmed",
   "rule2.tag": "Rule 2",
   "rule2.title": "Take the rally that ends soonest",
   "rule2.body": "The rally list already sorts by which one ends first, so the rally at the top is usually the one to join. A slot still empty when a rally launches is damage nobody gets.",

@@ -60,9 +60,8 @@ export const EVENT = {
    */
   rules: {
     /**
-     * "110k troops, 1-11-98". Read as thousands, since 1k + 11k + 98k is
-     * exactly 110k — as percentages the three would sum to 110%.
-     * Order assumed infantry / cavalry / archers.
+     * "110k troops, 1-11-98", confirmed: 1k infantry, 11k cavalry,
+     * 98k archers, totalling 110k.
      */
     march: {
       total: 110_000,
@@ -70,8 +69,8 @@ export const EVENT = {
       cavalry: 11_000,
       archers: 98_000,
     },
-    /** Flip to true once the split above is confirmed correct. */
-    marchConfirmed: false,
+    /** Confirmed correct. */
+    marchConfirmed: true,
   },
 
   /**
