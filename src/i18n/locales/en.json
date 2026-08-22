@@ -74,7 +74,7 @@
   "rule2.title": "Take the rally that ends soonest",
   "rule2.body": "The rally list already sorts by which one ends first, so the rally at the top is usually the one to join. A slot still empty when a rally launches is damage nobody gets.",
   "rule2.star": "One thing breaks that order.",
-  "rule2.shot": "Rally list showing the countdown on each rally and the star in the top corner",
+  "rule2.shot": "Three starred rallies pinned to the top — 3:59, 3:39, 3:43. Not in time order. The one to join is the second.",
   "troop.infantry": "Infantry",
   "troop.cavalry": "Cavalry",
   "troop.archers": "Archers",

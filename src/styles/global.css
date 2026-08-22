@@ -459,7 +459,12 @@ img { max-width: 100%; display: block; }
   margin-top: 0.5rem;
 }
 .band--iron .shot__cap { color: rgb(237 241 245 / 0.6); }
-.shot img { border: 1px solid var(--hair); }
+.shot img {
+  border: 1px solid var(--hair);
+  max-height: 26rem;
+  width: auto;
+  margin-inline: auto;
+}
 
 /* ── Unconfirmed facts ─────────────────────────────────────────────────── */
 .todo {
