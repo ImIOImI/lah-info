@@ -509,7 +509,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ── Trap diagram ──────────────────────────────────────────────────────── */
 .trap { margin: 0; }
-.trap__svg { width: 100%; height: auto; display: block; overflow: visible; }
+.trap__svg { width: 100%; height: auto; display: block; overflow: visible; direction: ltr; }
 .trap__city { fill: rgb(237 241 245 / 0.28); }
 .trap__pit {
   fill: rgb(16 21 27 / 0.5);

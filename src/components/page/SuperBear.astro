@@ -16,6 +16,8 @@ const t = useTranslations(lang);
 const num = new Intl.NumberFormat(lang);
 const kingdom = EVENT.alliance.kingdom;
 const score = num.format(EVENT.entry.minJoinerScore);
+// The cap is a number, not a phrase: interpolated so it is written once.
+const cap = num.format(EVENT.rules.march.total);
 
 // A step happens at a moment or across a window; both render as one marker.
 const whenLabel = (at: number | readonly [number, number]) => {
@@ -86,10 +88,10 @@ const hosts = new Intl.ListFormat(lang, { type: 'disjunction' })
     <div class="rule">
       <p class="rule__tag">{t('rule1.tag')}</p>
       <div class="rule__body">
-        <h3 class="rule__title">{t('rule1.title')}</h3>
+        <h3 class="rule__title">{t('rule1.title', { cap })}</h3>
         <p class="mix__total">{num.format(EVENT.rules.march.total)}</p>
         <p class="numlabel">{t('rule1.caplabel')}</p>
-        <p class="step__body">{t('rule1.body')}</p>
+        <p class="step__body">{t('rule1.body', { cap })}</p>
         <TroopMix lang={lang} />
 
         <div class="faq">
@@ -97,7 +99,7 @@ const hosts = new Intl.ListFormat(lang, { type: 'disjunction' })
           {EVENT.rules.faq.map((q) => (
             <div class="faq__item">
               <p class="faq__q">{t(`faq.${q}.q`)}</p>
-              <p class="faq__a">{t(`faq.${q}.a`)}</p>
+              <p class="faq__a">{t(`faq.${q}.a`, { cap })}</p>
             </div>
           ))}
         </div>
@@ -187,7 +189,7 @@ const hosts = new Intl.ListFormat(lang, { type: 'disjunction' })
           <p class="step__when">{whenLabel(step.at)}</p>
           <div>
             <h3 class="step__title">{t(`step.${step.key}.title`)}</h3>
-            <p class="step__body">{t(`step.${step.key}.body`)}</p>
+            <p class="step__body">{t(`step.${step.key}.body`, { cap })}</p>
             {'link' in step && (
               <p><a class="step__link" href={`#${step.link}`}>{t(`step.${step.key}.link`)}</a></p>
             )}

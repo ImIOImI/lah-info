@@ -21,7 +21,11 @@ const scriptFace = SCRIPT_FONT[lang]?.split(':')[0].replaceAll('+', ' ');
 
 const kingdom = EVENT.alliance.kingdom;
 ---
-<html lang={lang} dir={isRtl(lang) ? 'rtl' : 'ltr'}>
+<html
+  lang={lang}
+  dir={isRtl(lang) ? 'rtl' : 'ltr'}
+  style={scriptFace ? `--script-face:'${scriptFace}'` : undefined}
+>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -30,7 +34,6 @@ const kingdom = EVENT.alliance.kingdom;
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href={fontHref} />
-    {scriptFace && <style set:html={`:root{--script-face:'${scriptFace}';}`} />}
   </head>
   <body>
     <header class="masthead">

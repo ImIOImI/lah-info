@@ -48,10 +48,14 @@ score screen.
 [kingshot-rally-timer](https://github.com/ImIOImI/kingshot-rally-timer), so a
 player sees a familiar switcher on both. Arabic renders right-to-left.
 
-Only `en.json` is filled in. The other files are `{}` and fall back to English
-key by key, so a half-translated language still renders a complete page. To add
-a translation, copy the keys you want from `en.json` and translate the values;
-leave the `{placeholders}` alone.
+All nine are fully translated. Missing keys still fall back to English one by
+one, so a partial language renders a complete page.
+
+`npm run check:i18n` compares every locale against `en.json` — same keys, same
+`{placeholders}`, nothing empty. It runs as part of `npm run build`, so CI will
+not deploy a locale that has drifted. Translate the values and leave the
+placeholders alone; numbers, times and names are injected from `event.ts` and
+formatted per locale by `Intl`, so they are never written into a sentence.
 
 Locales are added in three places: `astro.config.mjs`, `SUPPORTED` and `NAMES`
 in `src/i18n/ui.ts`, and a new `src/i18n/locales/<lang>.json`.
