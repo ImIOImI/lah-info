@@ -70,7 +70,7 @@ img { max-width: 100%; display: block; }
   padding-inline: var(--gutter);
 }
 
-.band { padding-block: var(--band-y); }
+.band { padding-block: var(--band-y); scroll-margin-top: 4rem; }
 .band--drift { background: var(--drift); }
 .band--iron  { background: var(--iron); color: var(--snow); }
 .band--iron .eyebrow { color: var(--ember-lift); }
@@ -295,9 +295,10 @@ img { max-width: 100%; display: block; }
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.16em;
-  color: rgb(237 241 245 / 0.6);
+  color: var(--ink-soft);
   margin: 0 0 1.5rem;
 }
+.band--iron .numlabel { color: rgb(237 241 245 / 0.6); }
 
 .bignum {
   font-family: var(--display);
@@ -337,6 +338,81 @@ img { max-width: 100%; display: block; }
   .step { grid-template-columns: 8rem minmax(0, 1fr) minmax(0, 18rem); gap: 2rem; align-items: start; }
   .step__when { padding-top: 0.35rem; }
 }
+
+/* ── Rules ────────────────────────────────────────────────────────────── */
+.rule {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding-block: 2.5rem;
+  border-top: 1px solid var(--hair);
+}
+.rule:first-of-type { margin-top: 2.5rem; }
+.rule__tag {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ember);
+  margin: 0;
+}
+.rule__title { font-size: clamp(1.375rem, 4vw, 2rem); margin-bottom: 1.25rem; }
+.rule__warn {
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--ember);
+}
+@media (min-width: 48rem) {
+  .rule { grid-template-columns: 8rem minmax(0, 1fr) minmax(0, 18rem); gap: 2rem; align-items: start; }
+  .rule__tag { padding-top: 0.5rem; }
+}
+
+/* ── Troop mix ─────────────────────────────────────────────────────────── */
+.mix { margin-bottom: 1.5rem; }
+.mix__total {
+  font-family: var(--display);
+  font-variation-settings: 'wdth' 82;
+  font-weight: 900;
+  font-size: clamp(2.5rem, 10vw, 4.5rem);
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 0.4rem;
+}
+.mix__bar { display: flex; height: 2.25rem; background: rgb(16 21 27 / 0.06); }
+.mix__seg { width: var(--w); }
+.mix__seg--infantry { background: var(--iron); }
+.mix__seg--cavalry  { background: var(--pelt); }
+.mix__seg--archers  { background: var(--ember); }
+
+.mix__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  list-style: none;
+  margin: 0.9rem 0 0;
+  padding: 0;
+}
+.mix__key { display: flex; align-items: baseline; gap: 0.5rem; }
+.mix__key::before {
+  content: '';
+  width: 0.75rem;
+  height: 0.75rem;
+  flex: none;
+  transform: translateY(0.05rem);
+}
+.mix__key--infantry::before { background: var(--iron); }
+.mix__key--cavalry::before  { background: var(--pelt); }
+.mix__key--archers::before  { background: var(--ember); }
+.mix__name {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.mix__n { font-variant-numeric: tabular-nums; font-weight: 700; }
 
 /* ── Screenshot slots ──────────────────────────────────────────────────── */
 .shot { margin: 0; }

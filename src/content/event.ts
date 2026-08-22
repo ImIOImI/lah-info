@@ -42,6 +42,27 @@ export const EVENT = {
   },
 
   /**
+   * The two rules that decide whether a joiner helps or wastes a slot.
+   */
+  rules: {
+    /**
+     * "110k troops, 1-11-98". Read as thousands, since 1k + 11k + 98k is
+     * exactly 110k — as percentages the three would sum to 110%.
+     * Order assumed infantry / cavalry / archers.
+     */
+    march: {
+      total: 110_000,
+      infantry: 1_000,
+      cavalry: 11_000,
+      archers: 98_000,
+    },
+    /** Flip to true once the split above is confirmed correct. */
+    marchConfirmed: false,
+    /** Why a starred rally is one to skip. */
+    starMeaning: TODO('what does a star on a rally mean, and why skip it?'),
+  },
+
+  /**
    * The tier ladder in the hero — the page's centrepiece.
    *
    * `tiers` are the Bear Hunt reward thresholds as they appear in game.

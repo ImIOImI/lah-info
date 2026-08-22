@@ -1,0 +1,40 @@
+---
+/**
+ * The required march as one proportional bar plus a counted legend. The shape
+ * of the bar carries the rule on its own — a reader who takes in nothing else
+ * can see that this march is almost entirely archers.
+ */
+import { EVENT } from '../content/event';
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const { total, infantry, cavalry, archers } = EVENT.rules.march;
+const num = new Intl.NumberFormat(lang);
+const parts = [
+  { key: 'infantry', n: infantry },
+  { key: 'cavalry', n: cavalry },
+  { key: 'archers', n: archers },
+] as const;
+---
+<div class="mix">
+  <p class="mix__total">{num.format(total)}</p>
+  <p class="numlabel">{t('rule1.totallabel')}</p>
+
+  <div class="mix__bar" role="img" aria-label={parts.map((p) => `${t(`troop.${p.key}`)} ${num.format(p.n)}`).join(', ')}>
+    {parts.map((p) => (
+      <span class={`mix__seg mix__seg--${p.key}`} style={`--w:${((p.n / total) * 100).toFixed(2)}%`}></span>
+    ))}
+  </div>
+
+  <ul class="mix__legend">
+    {parts.map((p) => (
+      <li class={`mix__key mix__key--${p.key}`}>
+        <span class="mix__name">{t(`troop.${p.key}`)}</span>
+        <span class="mix__n">{num.format(p.n)}</span>
+      </li>
+    ))}
+  </ul>
+</div>
