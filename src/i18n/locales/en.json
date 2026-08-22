@@ -85,14 +85,16 @@
   "waves.clock": "The clock counts down from {from} to zero.",
   "waves.warn": "A lower number is a later wave, not an earlier one.",
   "waves.find": "Read the time posted on your side of the trap, and launch when the clock reaches it.",
-  "waves.shot": "The same four sides on the map, each with its start time posted above it",
-  "trap.alt": "The hunting trap drawn as a diamond with a point at the north. Player cities crowd its four sides, north-east, south-east, south-west and north-west, and each side is labelled with its own start time.",
+  "trap.alt": "The hunting trap drawn as a diamond. Its corners are north, east, south and west, and each of its four sides is labelled with the start time for the players on that side.",
   "trap.trap1": "Bear",
   "trap.trap2": "trap",
-  "trap.caption": "Your city's side of the diamond is your start time.",
+  "trap.caption": "Corners are the compass points. Your city's side of the diamond is your start time.",
   "dir.n": "N",
   "dir.ne": "NE",
   "dir.se": "SE",
   "dir.sw": "SW",
-  "dir.nw": "NW"
+  "dir.nw": "NW",
+  "dir.e": "E",
+  "dir.s": "S",
+  "dir.w": "W"
 }

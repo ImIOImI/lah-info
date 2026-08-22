@@ -3,10 +3,10 @@
  * The trap and its four sides, drawn.
  *
  * This is the one idea on the page that is spatial rather than verbal, so it
- * is a drawing: the trap is a diamond with a point at the north, its four
- * sides are the edges between those points, and player cities crowd each one.
- * A diagram of that survives translation intact where a paragraph about
- * "sides" may not.
+ * is a drawing: the trap is a diamond, its corners are the compass points and
+ * its four sides are the edges between them, each carrying a start time.
+ * Naming the corners lets a reader work out "the NE side" for themselves
+ * rather than being told the same thing twice.
  *
  * Sides come from EVENT.waves.sides, clockwise from the north point.
  */
@@ -42,26 +42,34 @@ const sides = EVENT.waves.sides.map((side, i) => {
   return {
     ...side,
     cities,
-    lx: mid.x + n.x * 62,
-    ly: mid.y + n.y * 62,
+    lx: mid.x + n.x * 60,
+    ly: mid.y + n.y * 60,
   };
 });
 
 const diamond = `${CX},${CY - R} ${CX + R},${CY} ${CX},${CY + R} ${CX - R},${CY}`;
+
+/** The corners are the compass points the sides are named from. */
+const corners = [
+  { dir: 'n', x: CX, y: CY - R - 14, anchor: 'middle' },
+  { dir: 'e', x: CX + R + 14, y: CY + 5, anchor: 'start' },
+  { dir: 's', x: CX, y: CY + R + 24, anchor: 'middle' },
+  { dir: 'w', x: CX - R - 14, y: CY + 5, anchor: 'end' },
+] as const;
 ---
 <figure class="trap">
-  <svg viewBox="98 92 244 220" role="img" aria-label={t('trap.alt')} class="trap__svg">
-    <text x={CX} y={CY - R - 26} text-anchor="middle" class="trap__north">{t('dir.n')}</text>
-    <line x1={CX} y1={CY - R - 20} x2={CX} y2={CY - R - 8} class="trap__needle" />
-
+  <svg viewBox="100 100 240 200" role="img" aria-label={t('trap.alt')} class="trap__svg">
     {sides.map((side) => (
       <>
         {side.cities.map((c) => (
           <rect x={c.x} y={c.y} width="11" height="11" class="trap__city" />
         ))}
-        <text x={side.lx} y={side.ly - 6} text-anchor="middle" class="trap__dir">{t(`dir.${side.dir}`)}</text>
-        <text x={side.lx} y={side.ly + 18} text-anchor="middle" class="trap__time">{side.time}</text>
+        <text x={side.lx} y={side.ly + 7} text-anchor="middle" class="trap__time">{side.time}</text>
       </>
+    ))}
+
+    {corners.map((c) => (
+      <text x={c.x} y={c.y} text-anchor={c.anchor} class="trap__dir">{t(`dir.${c.dir}`)}</text>
     ))}
 
     <polygon points={diamond} class="trap__pit" />

@@ -406,14 +406,13 @@ img { max-width: 100%; display: block; }
   stroke-width: 2;
   stroke-dasharray: 7 5;
 }
-.trap__north, .trap__dir {
+.trap__dir {
   fill: rgb(237 241 245 / 0.55);
   font-family: var(--display);
   font-weight: 700;
   font-size: 13px;
   letter-spacing: 0.12em;
 }
-.trap__needle { stroke: rgb(237 241 245 / 0.35); stroke-width: 1.5; }
 .trap__label {
   fill: var(--ember-lift);
   font-family: var(--display);
@@ -430,7 +429,6 @@ img { max-width: 100%; display: block; }
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.02em;
 }
-.trap + .shot { margin-top: 2rem; }
 .trap__cap {
   font-size: 0.8125rem;
   color: rgb(237 241 245 / 0.6);
