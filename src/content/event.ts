@@ -74,29 +74,6 @@ export const EVENT = {
   },
 
   /**
-   * The tier ladder in the hero — the page's centrepiece.
-   *
-   * `tiers` are the Bear Hunt reward thresholds as they appear in game.
-   * `soloBest`  = what a single strong alliance manages on a normal bear.
-   * `superBest` = what the combined Super Bear rallies have actually hit.
-   *
-   * Flip `numbersAreReal` to true once these are your real figures; until
-   * then the ladder is labelled as a sample so nobody quotes it as a record.
-   */
-  ladder: {
-    numbersAreReal: false,
-    tiers: [
-      { label: 'Tier 1', damage: 500_000_000 },
-      { label: 'Tier 2', damage: 1_000_000_000 },
-      { label: 'Tier 3', damage: 2_000_000_000 },
-      { label: 'Tier 4', damage: 3_500_000_000 },
-      { label: 'Max', damage: 5_000_000_000 },
-    ],
-    soloBest: 1_400_000_000,
-    superBest: 6_200_000_000,
-  },
-
-  /**
    * Event-day timeline. `at` is minutes relative to launch (negative = before)
    * and becomes the "−30 MIN" marker on the page. `shot` names the screenshot
    * that belongs to the step — drop the file at public/shots/<shot>.png.
