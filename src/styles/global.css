@@ -55,7 +55,7 @@ p:last-child { margin-bottom: 0; }
 
 a { color: inherit; }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 :focus-visible {
   outline: 3px solid var(--ember);
@@ -407,7 +407,7 @@ img { max-width: 100%; display: block; }
 /* ── Marked-up screenshot ──────────────────────────────────────────────── */
 .anno { margin: 0; }
 .anno__stage { position: relative; display: block; line-height: 0; }
-.anno__stage img { width: 100%; height: auto; border: 1px solid var(--hair); }
+.anno__stage img { width: 100%; border: 1px solid var(--hair); }
 
 .anno__box {
   position: absolute;
