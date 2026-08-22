@@ -1,0 +1,38 @@
+---
+/**
+ * The Damage Point Details screenshot with the two rows that matter marked.
+ *
+ * The marks are positioned HTML rather than being burned into the image, so
+ * the labels come from the locale files and translate with everything else.
+ * Coordinates are percentages of the image box, so they hold at any width.
+ *
+ * They are measured against src/shots/score.png (836x1265). Replacing that
+ * screenshot means re-measuring these four numbers.
+ */
+import { Image } from 'astro:assets';
+import score from '../shots/score.png';
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const marks = [
+  { key: 'joiner', tone: 'joiner', top: 9.5, height: 10.9 },
+  { key: 'leader', tone: 'leader', top: 57.7, height: 11.9 },
+] as const;
+---
+<figure class="anno">
+  <div class="anno__stage">
+    <Image src={score} alt={t('anno.alt')} widths={[420, 840]} sizes="(min-width: 52rem) 26rem, 90vw" loading="lazy" />
+    {marks.map((m) => (
+      <div
+        class={`anno__box anno__box--${m.tone}`}
+        style={`--top:${m.top}%;--height:${m.height}%`}
+      >
+        <span class="anno__tag">{t(`anno.${m.key}`)}</span>
+      </div>
+    ))}
+  </div>
+  <figcaption class="shot__cap">{t('anno.caption')}</figcaption>
+</figure>

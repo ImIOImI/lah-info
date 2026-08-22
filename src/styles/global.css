@@ -352,11 +352,46 @@ img { max-width: 100%; display: block; }
   .rule__tag { padding-top: 0.5rem; }
 }
 
+/* ── Marked-up screenshot ──────────────────────────────────────────────── */
+.anno { margin: 0; }
+.anno__stage { position: relative; display: block; line-height: 0; }
+.anno__stage img { width: 100%; height: auto; border: 1px solid var(--hair); }
+
+.anno__box {
+  position: absolute;
+  inset-inline: 5.7% 5.8%;
+  top: var(--top);
+  height: var(--height);
+  border: 3px solid;
+  pointer-events: none;
+}
+.anno__box--joiner { border-color: var(--ember); }
+.anno__box--leader { border-color: var(--iron); }
+
+/* The tag straddles the box's top edge, so it covers almost nothing. */
+.anno__tag {
+  position: absolute;
+  top: 0;
+  inset-inline-start: -3px;
+  transform: translateY(-50%);
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 0.6875rem;
+  line-height: 1.5;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  padding: 0.1rem 0.45rem;
+  color: var(--snow);
+}
+.anno__box--joiner .anno__tag { background: var(--ember); }
+.anno__box--leader .anno__tag { background: var(--iron); }
+
 /* ── Before and after ──────────────────────────────────────────────────── */
 .pair { display: grid; gap: 1.75rem; margin-top: 2rem; }
 @media (min-width: 34rem) { .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .pair .shot img { max-height: 30rem; }
-.sub .shot img { max-height: 32rem; }
+
 .shot__label {
   font-family: var(--display);
   font-weight: 900;
@@ -646,7 +681,11 @@ img { max-width: 100%; display: block; }
 .sub { margin-top: 3rem; border-top: 1px solid rgb(237 241 245 / 0.16); padding-top: 2.5rem; }
 .band--iron .caveat__body { color: rgb(237 241 245 / 0.7); }
 .band--iron .caveat__do { color: var(--snow); }
-@media (min-width: 52rem) { .split { grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 3.5rem; align-items: start; } }
+@media (min-width: 52rem) {
+  .split { grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 3.5rem; align-items: start; }
+  /* The marked-up board needs more room than a plain screenshot. */
+  .sub { grid-template-columns: minmax(0, 1fr) minmax(0, 26rem); }
+}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
