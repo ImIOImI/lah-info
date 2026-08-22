@@ -6,6 +6,7 @@ matching placeholder box on the page is replaced automatically.
 | Slot | What to capture |
 |---|---|
 | `score` | Bear Hunt results, with your top joiner score visible |
+| `waves` | Bookmarks around the hunting trap, each labelled with its start time |
 | `gather` | The Super Bear map bookmark beside the alliance hunting trap |
 | `watch` | Alliance chat with the rally leader list posted |
 | `join` | Rally join screen, join button visible |

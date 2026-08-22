@@ -76,6 +76,20 @@ export const EVENT = {
   },
 
   /**
+   * Rallies launch in waves rather than all at once. Which side of the
+   * hunting trap you stand on decides your wave, and the bookmark you are
+   * sent to is labelled with your start time.
+   *
+   * The clock counts DOWN from 30:00 to zero, so a LOWER number is a LATER
+   * wave. Times are read off the bookmarks placed around the trap — add,
+   * remove or reorder them here and the page follows.
+   */
+  waves: {
+    clockFrom: '30:00',
+    times: ['30:00', '29:00', '28:30', '28:00'],
+  },
+
+  /**
    * Event-day timeline. `at` is minutes relative to launch (negative = before)
    * and becomes the time marker on the page. Use a pair for a window, e.g.
    * [-120, -60] renders as "1-2 hours before". `shot` names the screenshot

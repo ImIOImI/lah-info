@@ -396,6 +396,70 @@ img { max-width: 100%; display: block; }
 }
 .mix__n { font-variant-numeric: tabular-nums; font-weight: 700; }
 
+/* ── Wave order ────────────────────────────────────────────────────────── */
+.waves { margin: 2rem 0; }
+.waves__label {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgb(237 241 245 / 0.6);
+  margin: 0 0 1rem;
+}
+.waves__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.wave { display: flex; align-items: baseline; gap: 0.5rem; }
+.wave__n {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  color: var(--iron);
+  background: var(--ember-lift);
+  padding: 0.15rem 0.4rem;
+  flex: none;
+}
+.wave__t {
+  font-family: var(--display);
+  font-variation-settings: 'wdth' 84;
+  font-weight: 900;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+/* Says which way the clock runs without spending a sentence on it. */
+.waves__arrow {
+  height: 2px;
+  background: linear-gradient(to right, var(--ember-lift), rgb(237 241 245 / 0.15));
+  margin: 1rem 0 0.6rem;
+}
+[dir='rtl'] .waves__arrow {
+  background: linear-gradient(to left, var(--ember-lift), rgb(237 241 245 / 0.15));
+}
+.waves__down {
+  font-size: 0.875rem;
+  color: rgb(237 241 245 / 0.6);
+  margin: 0;
+}
+.waves__warn {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(1.125rem, 3.5vw, 1.5rem);
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  color: var(--ember-lift);
+  margin: 1.5rem 0;
+  max-width: 24ch;
+}
+
 /* ── Questions ─────────────────────────────────────────────────────────── */
 .faq { margin-top: 2rem; border-top: 1px solid var(--hair); padding-top: 1.5rem; }
 .faq__label {

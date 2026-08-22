@@ -21,8 +21,8 @@
   "day.launch": "Launch",
   "day.before": "{n} min before",
   "day.after": "{n} min after",
-  "step.gather.title": "Go to the Super Bear bookmark",
-  "step.gather.body": "LAH places a bookmark on the map called Super Bear. Open it and move there well ahead of time — it drops you next to the alliance hunting trap. Do not start a rally of your own.",
+  "step.gather.title": "Go to the bookmark you are given",
+  "step.gather.body": "LAH places bookmarks on the map around the alliance hunting trap. Move to yours well ahead of time. Do not start a rally of your own.",
   "step.gather.shot": "The Super Bear bookmark on the map, beside the alliance hunting trap, with a player arriving",
   "step.watch.title": "Watch alliance chat",
   "step.watch.body": "Rally leaders are named in chat. Learn the names now so you are not reading when the rally opens.",
@@ -78,5 +78,12 @@
   "faq.archers.a": "Bring every archer you have, then fill the rest of the 110,000 with extra cavalry. Getting close to the recommended split is what earns everyone the most points, but a full march with extra cavalry is far better than a short one.",
   "penalty.note": "The recommended split is not one of the rules. Nobody is removed for being short on archers.",
   "day.beforeHours": "{n} hours before",
-  "day.beforeRange": "{a}-{b} hours before"
+  "day.beforeRange": "{a}-{b} hours before",
+  "waves.title": "Rallies go in waves",
+  "waves.body": "Nobody launches all at once. The side of the hunting trap you stand on decides your wave, and the bookmark you are sent to is labelled with your start time.",
+  "waves.order": "Wave order",
+  "waves.clock": "The clock counts down from {from} to zero.",
+  "waves.warn": "A lower number is a later wave, not an earlier one.",
+  "waves.find": "Your start time is written on your bookmark. Go to that bookmark and launch when the clock reaches the time on it.",
+  "waves.shot": "Bookmarks around the hunting trap, each labelled with its own start time"
 }
