@@ -20,11 +20,14 @@ export const EVENT = {
     tag: 'LAH',
     /** What the three letters stand for. Shown under the logo in the footer. */
     name: 'Last Hope',
-    /** Kingshot state number, e.g. "1247". */
-    state: TODO('which state number?'),
+    /** Kingshot kingdom number. */
+    kingdom: '701',
   },
 
-  /** Who to ask about taking part. R4 is the officer rank in each alliance. */
+  /**
+   * Who to ask about taking part. R4 is the officer rank in each alliance.
+   * LAH hosts Super Bear; DEE and ICE are partner alliances.
+   */
   contact: {
     r4Of: ['DEE', 'ICE', 'LAH'],
   },

@@ -1,5 +1,5 @@
 ---
-import { EVENT, isTodo } from '../../content/event';
+import { EVENT } from '../../content/event';
 import { useTranslations, type Lang } from '../../i18n/ui';
 import TroopMix from '../TroopMix.astro';
 import Countdown from '../Countdown.astro';
@@ -13,11 +13,7 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 
 const num = new Intl.NumberFormat(lang);
-// Until the state number is known, use the copy variants that omit it
-// rather than printing a placeholder into the middle of a sentence.
-const state = EVENT.alliance.state;
-const haveState = !isTodo(state);
-const k = (base: string) => (haveState ? base : `${base}.nostate`);
+const kingdom = EVENT.alliance.kingdom;
 const score = num.format(EVENT.entry.minJoinerScore);
 
 // A step happens at a moment or across a window; both render as one marker.
@@ -42,7 +38,7 @@ const hosts = new Intl.ListFormat(lang, { type: 'disjunction' })
 ---
 <section class="band hero">
   <div class="wrap">
-    <p class="eyebrow">{t(k('sb.eyebrow'), { state })}</p>
+    <p class="eyebrow">{t('sb.eyebrow', { kingdom })}</p>
     <h1 class="hero__title">{t('sb.title')}</h1>
     <p class="hero__thesis">{t('sb.thesis')}</p>
     <p class="hero__act"><a class="btn" href="#join">{t('sb.cta')}</a></p>
@@ -55,7 +51,7 @@ const hosts = new Intl.ListFormat(lang, { type: 'disjunction' })
     <p class="bignum">{score}</p>
     <p class="numlabel">{t('entry.numlabel')}</p>
     <p class="lede">{t('entry.lede', { score })}</p>
-    <p class="lede">{t(k('entry.any'), { state })}</p>
+    <p class="lede">{t('entry.any', { kingdom })}</p>
     <p class="lede">{t('entry.experienced')}</p>
 
     <div class="split sub">

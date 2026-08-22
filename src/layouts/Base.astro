@@ -1,6 +1,6 @@
 ---
 import { NAMES, SCRIPT_FONT, isRtl, useTranslations, localePath, type Lang } from '../i18n/ui';
-import { EVENT, isTodo } from '../content/event';
+import { EVENT } from '../content/event';
 import LangSwitcher from '../components/LangSwitcher.astro';
 import Todo from '../components/Todo.astro';
 import '../styles/global.css';
@@ -19,8 +19,7 @@ const families = [
 const fontHref = `https://fonts.googleapis.com/css2?${families.map((f) => `family=${f}`).join('&')}&display=swap`;
 const scriptFace = SCRIPT_FONT[lang]?.split(':')[0].replaceAll('+', ' ');
 
-const state = EVENT.alliance.state;
-const haveState = !isTodo(state);
+const kingdom = EVENT.alliance.kingdom;
 ---
 <html lang={lang} dir={isRtl(lang) ? 'rtl' : 'ltr'}>
   <head>
@@ -55,7 +54,7 @@ const haveState = !isTodo(state);
       <div class="wrap">
         <p class="foot__mark">LAH</p>
         <p class="foot__name"><Todo value={EVENT.alliance.name} label={t('todo.label')} /></p>
-        <p>{haveState && `${t('footer.state', { state })} · `}{NAMES[lang]}</p>
+        <p>{t('footer.kingdom', { kingdom })} · {NAMES[lang]}</p>
         <p>{t('footer.built')}</p>
       </div>
     </footer>
