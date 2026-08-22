@@ -78,5 +78,8 @@
   "cd.days": "Days",
   "cd.hours": "Hrs",
   "cd.minutes": "Min",
-  "cd.seconds": "Sec"
+  "cd.seconds": "Sec",
+  "penalty.eyebrow": "If you break either rule",
+  "penalty.title": "You are removed from the alliance. No warning.",
+  "penalty.body": "Both rules are easy to follow and easy to check. Read them before you come, because nobody is going to stop and explain them on the day."
 }

@@ -312,6 +312,14 @@ img { max-width: 100%; display: block; }
   margin: 0 0 0.5rem;
 }
 
+/* ── Consequence ───────────────────────────────────────────────────────── */
+.penalty { padding-block: clamp(3rem, 9vw, 5rem); }
+.penalty__title {
+  font-size: clamp(1.875rem, 6.5vw, 3.5rem);
+  max-width: 18ch;
+  margin-bottom: 1.25rem;
+}
+
 /* ── Countdown ─────────────────────────────────────────────────────────── */
 .cd { margin: 2rem 0 2.5rem; }
 .cd__state {
