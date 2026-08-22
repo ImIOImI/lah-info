@@ -5,7 +5,7 @@ matching placeholder box on the page is replaced automatically.
 
 | Slot | What to capture |
 |---|---|
-| `score` | Bear Hunt results, with your top joiner score visible |
+| `score` | A rally's Damage Point Details, showing joiner scores. **Its caption quotes the figures in the current image — update `entry.shot` if you replace it.** |
 | `gather` | The Super Bear map bookmark beside the alliance hunting trap |
 | `watch` | Alliance chat with the rally leader list posted |
 | `join` | Rally join screen, join button visible |
