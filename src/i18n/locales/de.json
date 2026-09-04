@@ -230,5 +230,10 @@
   "sl.cycle.do": "Haltet beim Warten sicheren Abstand. Nah genug, um an die Relikte zu kommen, weit genug, um nicht im Stehen abgeräumt zu werden, bevor die Rally landet.",
   "sl.shrine.title": "Der Schwertschrein",
   "sl.lock.targets.head": "Angreifer suchen sich ihre Ziele.",
-  "sl.lock.targets.body": "Die Sanktume und der Glockenturm stehen im Mittelpunkt. Darüber hinaus holt so viele weitere Erstbelohnungen wie möglich — jedes Gebäude, das wir zuerst erreichen, zahlt einmal, ob wir es halten oder nicht."
+  "sl.lock.targets.body": "Die Sanktume und der Glockenturm stehen im Mittelpunkt. Darüber hinaus holt so viele weitere Erstbelohnungen wie möglich — jedes Gebäude, das wir zuerst erreichen, zahlt einmal, ob wir es halten oder nicht.",
+  "squads.title": "Wer in welchem Trupp ist",
+  "squads.lede": "Zwei Legionen, je drei Trupps. Such dein Gesicht und lies oben die Aufgabe dieses Trupps.",
+  "squads.legion": "Legion {n}",
+  "squads.note": "Die Allianzbelohnungen richten sich nach dem Ergebnis von Legion 1, deshalb trägt Legion 1 die schwereren Accounts. Die persönlichen Belohnungen richten sich in beiden nach deinem eigenen Reliktpunkte-Rang.",
+  "squads.pick": "Legion wählen"
 }

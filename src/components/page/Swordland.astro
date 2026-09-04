@@ -3,6 +3,7 @@ import { EVENT, isTodo } from '../../content/event';
 import { useTranslations, type Lang } from '../../i18n/ui';
 import Todo from '../Todo.astro';
 import BuildingTable from '../BuildingTable.astro';
+import Squads from '../Squads.astro';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -90,7 +91,16 @@ const shrineFirstYou = num.format(shrine.personal.first);
   </div>
 </section>
 
-<section class="band band--drift">
+<section class="band band--iron">
+  <div class="wrap">
+    <h2 class="h-section">{t('squads.title')}</h2>
+    <p class="lede">{t('squads.lede')}</p>
+    <Squads lang={lang} />
+    <p class="picks__note">{t('squads.note')}</p>
+  </div>
+</section>
+
+<section class="band">
   <div class="wrap">
     <h2 class="h-section">{t('sl.rot.title')}</h2>
     <p class="lede">{t('sl.rot.body', { heal })}</p>
@@ -102,7 +112,7 @@ const shrineFirstYou = num.format(shrine.personal.first);
   </div>
 </section>
 
-<section class="band">
+<section class="band band--drift">
   <div class="wrap">
     <h2 class="h-section">{t('sl.lock.title', { n: SL.opening.lockMinutes })}</h2>
     <p class="lede">{t('sl.lock.lede', { n: SL.opening.lockMinutes })}</p>

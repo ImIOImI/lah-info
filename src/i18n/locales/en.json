@@ -230,5 +230,10 @@
   "sl.cycle.do": "Keep a safe distance while you wait. Close enough to reach the relics, far enough that you are not picked off standing still before the rally lands.",
   "sl.shrine.title": "The Swordshrine",
   "sl.lock.targets.head": "Attackers pick their targets.",
-  "sl.lock.targets.body": "The Sanctums and the Bell Tower are the focus. Past those, try for as many other first rewards as possible — every building we reach first pays once, whether we hold it or not."
+  "sl.lock.targets.body": "The Sanctums and the Bell Tower are the focus. Past those, try for as many other first rewards as possible — every building we reach first pays once, whether we hold it or not.",
+  "squads.title": "Who is in which squad",
+  "squads.lede": "Two Legions, three squads each. Find your face, and read the duty for that squad above.",
+  "squads.legion": "Legion {n}",
+  "squads.note": "Alliance rewards follow Legion 1's result, so Legion 1 carries the heavier accounts. Personal rewards follow your own Relic Point rank in either one.",
+  "squads.pick": "Choose a legion"
 }

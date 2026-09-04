@@ -230,5 +230,10 @@
   "sl.cycle.do": "Beklerken güvenli mesafede durun. Kalıntılara ulaşacak kadar yakın, seferberlik inmeden yerinde avlanmayacak kadar uzak.",
   "sl.shrine.title": "Kılıç Mabedi",
   "sl.lock.targets.head": "Saldırganlar hedeflerini seçer.",
-  "sl.lock.targets.body": "Odak Sanktumlar ve Çan Kulesi. Bunların ötesinde mümkün olduğunca çok ilk ödül almaya çalışın — ilk ulaştığımız her bina, tutalım ya da tutmayalım, bir kez öder."
+  "sl.lock.targets.body": "Odak Sanktumlar ve Çan Kulesi. Bunların ötesinde mümkün olduğunca çok ilk ödül almaya çalışın — ilk ulaştığımız her bina, tutalım ya da tutmayalım, bir kez öder.",
+  "squads.title": "Kim hangi takımda",
+  "squads.lede": "İki Lejyon, her birinde üç takım. Yüzünü bul ve o takımın görevini yukarıdan oku.",
+  "squads.legion": "Lejyon {n}",
+  "squads.note": "İttifak ödülleri Lejyon 1'in sonucunu izler, bu yüzden ağır hesapları Lejyon 1 taşır. Kişisel ödüller her ikisinde de kendi Kalıntı Puanı sıralamanı izler.",
+  "squads.pick": "Lejyon seç"
 }

@@ -230,5 +230,10 @@
   "sl.cycle.do": "Gardez une distance de sécurité pendant l'attente. Assez près pour atteindre les reliques, assez loin pour ne pas vous faire cueillir à l'arrêt avant que le rassemblement n'arrive.",
   "sl.shrine.title": "Le Sanctuaire de l'Épée",
   "sl.lock.targets.head": "Les attaquants choisissent leurs cibles.",
-  "sl.lock.targets.body": "Les Sanctuaires et le Beffroi sont la priorité. Au-delà, visez autant d'autres premières récompenses que possible — chaque bâtiment que nous atteignons en premier paie une fois, que nous le gardions ou non."
+  "sl.lock.targets.body": "Les Sanctuaires et le Beffroi sont la priorité. Au-delà, visez autant d'autres premières récompenses que possible — chaque bâtiment que nous atteignons en premier paie une fois, que nous le gardions ou non.",
+  "squads.title": "Qui est dans quelle escouade",
+  "squads.lede": "Deux Légions, trois escouades chacune. Trouve ton visage, puis relis plus haut le rôle de cette escouade.",
+  "squads.legion": "Légion {n}",
+  "squads.note": "Les récompenses d'alliance suivent le résultat de la Légion 1, c'est pourquoi la Légion 1 porte les comptes les plus lourds. Les récompenses personnelles suivent ton propre rang en Points de Relique dans l'une comme dans l'autre.",
+  "squads.pick": "Choisir une légion"
 }

@@ -230,5 +230,10 @@
   "sl.cycle.do": "Mantened una distancia segura mientras esperáis. Lo bastante cerca para llegar a las reliquias, lo bastante lejos para que no os cacen parados antes de que llegue la convocatoria.",
   "sl.shrine.title": "El Altar de la Espada",
   "sl.lock.targets.head": "Los atacantes eligen sus objetivos.",
-  "sl.lock.targets.body": "Los Santuarios y el Campanario son el foco. Más allá de eso, id a por tantas primeras recompensas como sea posible: cada edificio al que llegamos primero paga una vez, lo mantengamos o no."
+  "sl.lock.targets.body": "Los Santuarios y el Campanario son el foco. Más allá de eso, id a por tantas primeras recompensas como sea posible: cada edificio al que llegamos primero paga una vez, lo mantengamos o no.",
+  "squads.title": "Quién está en cada escuadra",
+  "squads.lede": "Dos Legiones, tres escuadras cada una. Busca tu cara y lee arriba el cometido de esa escuadra.",
+  "squads.legion": "Legión {n}",
+  "squads.note": "Las recompensas de alianza siguen el resultado de la Legión 1, por eso la Legión 1 lleva las cuentas más pesadas. Las recompensas personales siguen tu propio rango de Puntos de Reliquia en cualquiera de las dos.",
+  "squads.pick": "Elige una legión"
 }

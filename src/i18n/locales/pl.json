@@ -230,5 +230,10 @@
   "sl.cycle.do": "Czekając, trzymajcie bezpieczny dystans. Dość blisko, by sięgnąć relikwii, dość daleko, by nie dać się zdjąć w miejscu, zanim zbiórka doleci.",
   "sl.shrine.title": "Świątynia Miecza",
   "sl.lock.targets.head": "Atakujący wybierają swoje cele.",
-  "sl.lock.targets.body": "Sanktuaria i Dzwonnica są priorytetem. Poza nimi bierzcie tyle innych pierwszych nagród, ile się da — każdy budynek, do którego dotrzemy pierwsi, płaci raz, niezależnie od tego, czy go utrzymamy."
+  "sl.lock.targets.body": "Sanktuaria i Dzwonnica są priorytetem. Poza nimi bierzcie tyle innych pierwszych nagród, ile się da — każdy budynek, do którego dotrzemy pierwsi, płaci raz, niezależnie od tego, czy go utrzymamy.",
+  "squads.title": "Kto jest w której drużynie",
+  "squads.lede": "Dwa Legiony, po trzy drużyny każdy. Znajdź swoją twarz i przeczytaj wyżej zadanie tej drużyny.",
+  "squads.legion": "Legion {n}",
+  "squads.note": "Nagrody sojuszu zależą od wyniku Legionu 1, dlatego to Legion 1 niesie cięższe konta. Nagrody osobiste zależą od twojej własnej pozycji w Punktach Relikwii w każdym z nich.",
+  "squads.pick": "Wybierz legion"
 }

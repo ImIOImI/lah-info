@@ -11,6 +11,8 @@
   --ember: #E8461E;
   --pelt:  #5A4033;
   --ember-lift: #FF7A55;  /* ember, lightened to clear 4.5:1 on iron */
+  --brass-lift: #D8A75B;  /* jumpers, on iron */
+  --steel-lift: #9DB2C6;  /* garrison, on iron */
 
   --ink:      var(--iron);
   --ink-soft: #4A5866;
