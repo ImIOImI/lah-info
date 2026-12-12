@@ -10,7 +10,7 @@
  *  name, because a filename cannot carry Cherokee syllabics or Arabic. It
  *  doubles as what a player types to find that person in game.
  *
- *  Pulled from the MightPulse API (/alliances/701/LAH). To refresh a face,
+ *  Pulled from the MightPulse API. To refresh a face,
  *  drop a new PNG at src/avatars/<avatar>.png — no code change.
  * ─────────────────────────────────────────────────────────────────────────
  */

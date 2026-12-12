@@ -34,7 +34,7 @@ const whenLabel = (at: number | readonly [number, number]) => {
     : t('day.before', { n: early });
 };
 
-// Intl joins the alliance tags the way each language does — "DEE, ICE, or
+// English, "DEE o ICE" in Spanish — instead of hard-coding it.
 // LAH" in English, "DEE, ICE o LAH" in Spanish — instead of hard-coding it.
 const hosts = new Intl.ListFormat(lang, { type: 'disjunction' })
   .format([...EVENT.contact.r4Of]);

@@ -17,19 +17,16 @@ export const isTodo = (v: unknown): v is string =>
 
 export const EVENT = {
   alliance: {
-    tag: 'LAH',
-    /** What the three letters stand for. Shown under the logo in the footer. */
-    name: 'Last Hope',
     /** Kingshot kingdom number. */
     kingdom: '701',
   },
 
   /**
    * Who to ask about taking part. R4 is the officer rank in each alliance.
-   * LAH hosts Super Bear; DEE and ICE are partner alliances.
+   * DEE hosts Super Bear; ICE is a partner alliance.
    */
   contact: {
-    r4Of: ['DEE', 'ICE', 'LAH'],
+    r4Of: ['DEE', 'ICE'],
   },
 
   schedule: {
