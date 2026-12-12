@@ -10,7 +10,7 @@ const t = useTranslations(lang);
   <div class="wrap">
     <p class="eyebrow">{t('site.tagline')}</p>
     <h1 class="hero__title">{t('home.title')}</h1>
-    <p class="hero__thesis">{t('home.lede', { alliance: EVENT.alliance.name, kingdom: EVENT.alliance.kingdom })}</p>
+    <p class="hero__thesis">{t('home.lede', { alliance: EVENT.alliance.kingdom, kingdom: EVENT.alliance.kingdom })}</p>
     <div class="cards">
       <a class="card" href={localePath(lang, 'super-bear')}>
         <h2 class="card__title">{t('nav.superbear')}</h2>

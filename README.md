@@ -1,6 +1,6 @@
-# LAH — alliance site
+# 701 Info — kingdom site
 
-Informational site for the LAH alliance in Kingshot. Built because in-game chat
+Informational site for Kingdom 701 in Kingshot. Built because in-game chat
 is too short and its translator is unreliable: every page is written in nine
 languages and leans on screenshots so a player can follow it without reading
 much at all.

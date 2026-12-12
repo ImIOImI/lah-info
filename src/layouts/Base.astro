@@ -2,7 +2,6 @@
 import { NAMES, SCRIPT_FONT, asset, isRtl, useTranslations, localePath, type Lang } from '../i18n/ui';
 import { EVENT } from '../content/event';
 import LangSwitcher from '../components/LangSwitcher.astro';
-import Todo from '../components/Todo.astro';
 import '../styles/global.css';
 
 interface Props { lang: Lang; title: string; path: string }
@@ -38,7 +37,7 @@ const kingdom = EVENT.alliance.kingdom;
   <body>
     <header class="masthead">
       <div class="wrap masthead__in">
-        <a class="mark" href={localePath(lang, '')}>LA<span>H</span></a>
+        <a class="mark" href={localePath(lang, '')}>701 <span>Info</span></a>
         <nav class="masthead__nav" aria-label={t('site.title')}>
           <a class="navlink" href={localePath(lang, '')}
              aria-current={path === '' ? 'page' : undefined}>{t('nav.home')}</a>
@@ -57,8 +56,7 @@ const kingdom = EVENT.alliance.kingdom;
 
     <footer class="band band--iron foot">
       <div class="wrap">
-        <p class="foot__mark">LAH</p>
-        <p class="foot__name"><Todo value={EVENT.alliance.name} label={t('todo.label')} /></p>
+        <p class="foot__mark">701 Info</p>
         <p>{t('footer.kingdom', { kingdom })} · {NAMES[lang]}</p>
         <p>{t('footer.built')}</p>
       </div>

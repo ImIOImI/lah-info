@@ -54,8 +54,8 @@ export const EVENT = {
   },
 
   entry: {
-    /** Confirmed: the qualifying bar is a top joiner score of 100 million. */
-    minJoinerScore: 100_000_000,
+    /** Confirmed: the qualifying bar is a top joiner score of 200 million. */
+    minJoinerScore: 200_000_000,
   },
 
   /**
